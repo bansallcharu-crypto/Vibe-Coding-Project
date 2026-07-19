@@ -9,7 +9,7 @@ https://sales-dashboard-armjffhqclyb6bzbr8alva.streamlit.app/
 https://inventory-dashboard-jwkptbrwdzrvzsbmmgykhk.streamlit.app/
 
 4. Product Dashboard
-https://newtech-g2c4.onrender.com
+newtech-six.vercel.app
 
 5. KPI Dashboard
 https://kpi-dashboard-gmv7ntpndb6ycvb4jxxcrq.streamlit.app/
